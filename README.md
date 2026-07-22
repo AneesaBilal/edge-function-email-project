@@ -1,0 +1,2 @@
+# edge-function-email-project
+
